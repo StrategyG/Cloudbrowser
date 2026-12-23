@@ -1,3 +1,12 @@
+> **Status (23 Des 2026):** Bagian dari ekosistem
+> [StrategyG](https://github.com/StrategyG). Repositori ini dorman sejak
+> November 2026 (commit `main` terakhir 5 Nov 2026) dan merupakan kandidat
+> REVIVE Tier 2 bersyarat gerbang keamanan, karena permukaan kontrolnya
+> (Telegram + browser/agent) berisiko tinggi. **Belum production-ready**:
+> produksi penuh dengan Blender/Godot pada server nyata masih memerlukan
+> pengujian. Lisensi MIT (lihat `LICENSE`); batas akses dan data ada di
+> `SECURITY.md`, aturan kontribusi di `CONTRIBUTING.md`.
+
 ## Private Knowledge RAG + MCP (optional, Cloudbrowser v5)
 
 Cloudbrowser now includes a gated **MCP Python SDK 2.3.0** client and an opt-in **local-only RAG worker**. RAG uses Docling, LlamaIndex Core, a local 384-dimensional embedding model, and PostgreSQL/pgvector. The core browser and Studio workflows remain independent of the knowledge services; startup does not silently download AI models or call external RAG providers.
